@@ -1,0 +1,144 @@
+{
+  "coffee": [
+    {
+      "id": 1,
+      "name": "Espresso",
+      "price": 2.50,
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+      "description": "A strong and bold Italian coffee served in small shots."
+    },
+    {
+      "id": 2,
+      "name": "Cappuccino",
+      "price": 3.20,
+      "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348",
+      "description": "A classic coffee topped with foamy milk, perfect for mornings."
+    },
+    {
+      "id": 3,
+      "name": "Mocha",
+      "price": 3.80,
+      "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187",
+      "description": "A chocolate-flavored coffee that is sweet and creamy."
+    },
+    {
+      "id": 4,
+      "name": "desserts",
+      "price": 3.00,
+      "image": "images/desserts.png",
+      "description": "Sweet treats to pair with your favorite coffee."
+    },
+    {
+      "id": 5,
+      "name": "cold-beverages",
+      "price": 4.00,
+      "image": "images/cold-beverages.png",
+      "description": "Refreshing cold drinks to cool you down."
+    },
+    {
+      "id": 6,
+      "name": "coffee and bread",
+      "price": 5.00,
+      "image": "images/gallery-6.jpg",
+      "description": "A perfect combo of fresh bread and coffee for breakfast."
+    },
+    {
+      "id": 7,
+      "name": "green coffee",
+      "price": 4.00,
+      "image": "images/donut.jpg",
+      "description": "Healthy green coffee with natural antioxidants."
+    },
+    {
+      "id": 8,
+      "name": "donut coffee",
+      "price": 3.50,
+      "image": "images/greencoffee.jpg",
+      "description": "A delightful coffee paired with a soft donut."
+    },
+    {
+      "id": 9,
+      "name": "gallery",
+      "price": 5.00,
+      "image": "images/gallery-5.jpg",
+      "description": "Specialty coffee drinks showcased in our gallery."
+    },
+    {
+      "id": 10,
+      "name": "gallery",
+      "price": 5.00,
+      "image": "images/gallery-6.jpg",
+      "description": "Another selection of premium coffee experiences."
+    },
+    {
+      "id": 11,
+      "name": "Macha Late",
+      "price": 5.50,
+      "image": "images/machalate.png",
+      "description": "A strong and bold Italian coffee served in small shots."
+    },
+    {
+      "id": 12,
+      "name": "Coffee Bean",
+      "price": 3.20,
+      "image": "images/bean.png",
+      "description": "A classic coffee topped with foamy milk, perfect for mornings."
+    },
+    {
+      "id": 13,
+      "name": "Hot Late",
+      "price": 4.80,
+      "image": "images/hotlate.png",
+      "description": "A chocolate-flavored coffee that’s sweet and creamy."
+    },
+    {
+      "id": 14,
+      "name": "Ice Late",
+      "price": 4.70,
+      "image": "images/icelate.png",
+      "description": "Sweet treats to pair with your favorite coffee."
+    },
+    {
+      "id": 15,
+      "name": "Macha Late",
+      "price": 6.00,
+      "image": "images/machalate1.png",
+      "description": "Refreshing cold drinks to cool you down."
+    },
+    {
+      "id": 16,
+      "name": "Irish Macha",
+      "price": 5.70,
+      "image": "images/irish.png",
+      "description": "A perfect combo of fresh bread and coffee for breakfast."
+    },
+    {
+      "id": 17,
+      "name": "Macha Espesso",
+      "price": 4.00,
+      "image": "images/machaespesso.png",
+      "description": "Healthy green coffee with natural antioxidants."
+    },
+    {
+      "id": 18,
+      "name": "Ice Macha",
+      "price": 6.50,
+      "image": "images/icemacha.png",
+      "description": "A delightful coffee paired with a soft donut."
+    },
+    {
+      "id": 19,
+      "name": "Cream Coffee",
+      "price": 4.00,
+      "image": "images/cream.png",
+      "description": "Explore our coffee gallery with exclusive drinks."
+    },
+    {
+      "id": 20,
+      "name": "Hot Macha",
+      "price": 5.50,
+      "image": "images/hotmacha.png",
+      "description": "Premium coffee gallery selections for connoisseurs."
+    }
+  ]
+}
