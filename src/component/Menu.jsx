@@ -32,13 +32,6 @@ export default function Menu({ cart, setCart }) {
       <button className="button-simple">
         <Link to="/myorder">My Order ({cart.length})</Link>
       </button>
-      <div className="marquee-style">
-        <marquee width="100%" direction="left">
-          Coffee is one of the most beloved beverages worldwide, but its journey from plant to cup is a meticulous and multi-stage process.
-           Each step in the coffee production process influences the final flavor and quality. Here’s a closer look at how coffee is cultivated,
-            processed, and prepared, with a special focus on sustainable coffee production in Africa, particularly Uganda.
-        </marquee>
-      </div>
       <div className="container-grid">
         {coffees.map((item) => (
           <div className="grid-item" key={item.id}>

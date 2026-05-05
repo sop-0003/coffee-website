@@ -8,7 +8,7 @@ function Register({ onShowLogin }) {
   const [acceptedTerms, setAcceptedTerms] = useState(false);
 
   function getVal(){
-    if(password!=confirm){
+    if(password!==confirm){
       return;
     }
        axios

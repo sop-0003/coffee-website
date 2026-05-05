@@ -6,7 +6,7 @@ import Menu from "./Menu";
 import About from "./About";
 import Contact from "./Contact";
 import Myorder from "./Myorder";
-import Gal_Tes from "./Gal_Tes";
+import GalTes from "./GalTes";
 
 export default function Coffee() {
   var getVal = localStorage.getItem('USER');
@@ -39,7 +39,7 @@ export default function Coffee() {
               <li className="nav-item"><Link to="/contact" className="nav-link">Contact</Link></li>
               <li className="nav-item">
                 <p align="right" style={{textDecoration:"none",color: "yellow"}}>
-                    Login as: {getVal} || <a href='#' onClick={logout} style={{textDecoration:"none",color: "yellow"}}>Sign Out</a>
+                    Login as: {getVal} || <p onClick={logout} style={{textDecoration:"none",color: "yellow"}}>Sign Out</p>
                 </p>
             </li>
             </ul>
@@ -55,7 +55,7 @@ export default function Coffee() {
           <Route path="about" element={<About />} />
           <Route path="menu" element={<Menu cart={cart} setCart={setCart} />} />
           <Route path="myorder" element={<Myorder cart={cart} setCart={setCart}/>} />
-          <Route path="gal_tes" element={<Gal_Tes />} />
+          <Route path="gal_tes" element={<GalTes />} />
           <Route path="contact" element={<Contact />} />
         </Routes>
 
@@ -64,15 +64,15 @@ export default function Coffee() {
             <p className="copyright-text">© 2024 Coffee Shop</p>
 
             <div className="social-link-list">
-              <a href="#" className="social-link"><i className="fa-brands fa-facebook"></i></a>
-              <a href="#" className="social-link"><i className="fa-brands fa-instagram"></i></a>
-              <a href="#" className="social-link"><i className="fa-brands fa-x-twitter"></i></a>
+              <a href="/" className="social-link"><i className="fa-brands fa-facebook"></i></a>
+              <a href="/" className="social-link"><i className="fa-brands fa-instagram"></i></a>
+              <a href="/" className="social-link"><i className="fa-brands fa-x-twitter"></i></a>
             </div>
 
             <p className="policy-text">
-              <a href="#" className="policy-link">Privacy policy</a>
+              <a href="/" className="policy-link">Privacy policy</a>
               <span className="separator">•</span>
-              <a href="#" className="policy-link">Refund policy</a>
+              <a href="/" className="policy-link">Refund policy</a>
             </p>
           </div>
         </footer>

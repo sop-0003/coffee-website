@@ -1,10 +1,8 @@
-import logo from './logo.svg';
 import { useState } from 'react';
 import { useEffect } from 'react';
 import './App.css';
 import Coffee from './component/coffee';
 import "./component/style.css";
-import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import Register from './backand/Register';
 import Login from './backand/Login';

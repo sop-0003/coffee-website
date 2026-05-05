@@ -18,9 +18,9 @@ export default function About() {
               </p>
 
               <div className="social-link-list">
-                <a href="#" className="social-link"><i className="fa-brands fa-facebook"></i></a>
-                <a href="#" className="social-link"><i className="fa-brands fa-instagram"></i></a>
-                <a href="#" className="social-link"><i className="fa-brands fa-x-twitter"></i></a>
+                <a href="/" className="social-link"><i className="fa-brands fa-facebook"></i></a>
+                <a href="/" className="social-link"><i className="fa-brands fa-instagram"></i></a>
+                <a href="/" className="social-link"><i className="fa-brands fa-x-twitter"></i></a>
               </div>
             </div>
           </div>
